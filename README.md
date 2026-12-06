@@ -58,6 +58,7 @@
 
 ### Digital Signature
 ###### Digital Signature Scheme
+- [blockle-os](https://github.com/Blocklechain/blockle-os) Post-quantum LMS/HSS (RFC 8554) and ML-DSA-44 (FIPS 204) signature verification for Cortex-M microcontrollers, `no_std` and no-alloc.
 - [bls](https://github.com/w3f/bls) Aggregatable BLS sigantures. (w3f).
 - [bls-signatures](https://github.com/filecoin-project/bls-signatures) BLS Signatures in Rust.
 - [ed25519-dalek](https://github.com/dalek-cryptography/ed25519-dalek) Fast and efficient ed25519 signing and verification in Rust. (dalek)
