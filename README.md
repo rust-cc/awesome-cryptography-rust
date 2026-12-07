@@ -63,6 +63,7 @@
 - [ed25519-dalek](https://github.com/dalek-cryptography/ed25519-dalek) Fast and efficient ed25519 signing and verification in Rust. (dalek)
 - [milagro_bls](https://github.com/sigp/milagro_bls) BLS12-381 cryptography using Apache Milagro.
 - [nisty](https://github.com/nickray/nisty) NIST P-256 signatures for Cortex-M4 microcontrollers.
+- [Q-Crypto](https://github.com/Quantova/Q-Crypto) Post-quantum ML-DSA and SLH-DSA signatures with ML-KEM, tested against the NIST ACVP vectors. (Quantova)
 - [signatures](https://github.com/RustCrypto/signatures) Cryptographic signature algorithms (e.g. ECDSA, Ed25519).
 
 ###### Threshold Signature & Multi Party Signatures
