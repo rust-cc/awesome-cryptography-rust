@@ -146,6 +146,7 @@
 - [rcmixed](https://github.com/rust-cc/rcmixed) Mixed cryptosystem. inspired by PGP.
 - [RustySecrets](https://github.com/SpinResearch/RustySecrets) A Rust implementation of threshold Shamir's secret sharing.
 - [schnorrkel](https://github.com/w3f/schnorrkel) Schnorr VRFs and signatures on the Ristretto group.
+- [tlog-rs](https://github.com/amandykovxd/tlog-rs) Append-only Merkle tree transparency log with RFC 6962/9162 proofs, C2SP signed checkpoints and witness cosignatures.
 - [vdf](https://github.com/poanetwork/vdf) An implementation of Verifiable Delay Functions in Rust.
 - [Ronkathon](https://github.com/pluto/ronkathon) A number of mathematically transparent well documented implementations of many cryptographic primitives including elliptic curve pairings, KZG proofs, hashes, symmetric, and asymmetric primitive
 -[cryptography.rs](https://cryptography.rs/) A website that lists high-quality cryptography libraries developed by contributors of the Rust Community.
