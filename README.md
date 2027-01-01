@@ -58,6 +58,7 @@
 
 ### Digital Signature
 ###### Digital Signature Scheme
+- [bitcoin2050-shrincs](https://github.com/bitcoin-2050/shrincs-rs) SHRINCS hash-based signatures (BIP 363), post-quantum, no-std, verification proved in Lean 4.
 - [bls](https://github.com/w3f/bls) Aggregatable BLS sigantures. (w3f).
 - [bls-signatures](https://github.com/filecoin-project/bls-signatures) BLS Signatures in Rust.
 - [ed25519-dalek](https://github.com/dalek-cryptography/ed25519-dalek) Fast and efficient ed25519 signing and verification in Rust. (dalek)
